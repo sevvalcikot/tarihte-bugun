@@ -3,7 +3,7 @@
 -- Tablolara dışarıdan (anon, authenticated) erişim yoktur; yalnızca sunucu fonksiyonu okuyup yazar.
 
 create extension if not exists pg_cron;
-create extension if not exists pg_net;
+create extension if not exists pg_net with schema extensions;
 
 create table public.tb_aboneler (
   adres text primary key check (length(adres) between 20 and 1000),
