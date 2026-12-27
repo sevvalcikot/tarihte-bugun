@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Tarihte Bugün</title>
+    <meta name="description" content="Bugün tarihte ne oldu? Her günün olayları, doğumları ve ölümleri, bütün yılda arama ve günlük bildirim." />
+    <meta name="theme-color" content="#15110f" />
+    <meta name="color-scheme" content="dark" />
+
+    <link rel="preload" href="yil.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="kod/{{CSS}}" />
+    <link rel="preconnect" href="https://thumb.wikimedia.org" crossorigin />
+
+    <!-- Ana ekrana eklenince uygulama gibi açılsın -->
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="simge-192.png" />
+    <link rel="apple-touch-icon" href="simge-180.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Tarihte Bugün" />
+
+    <!-- Bağlantı WhatsApp gibi yerlerde paylaşılınca görünen kart -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:title" content="Tarihte Bugün" />
+    <meta property="og:description" content="Bugün tarihte ne oldu? Her günün olayları, doğumları ve ölümleri." />
+    <meta property="og:url" content="https://sevvalcikot.github.io/tarihte-bugun/" />
+    <meta property="og:image" content="https://sevvalcikot.github.io/tarihte-bugun/paylasim.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <style>
+      @font-face { font-family: Yil; src: url(yil.woff2) format('woff2'); font-display: block; }
+      html { background: #15110f; }
+    </style>
+    <script type="module" src="kod/{{JS}}"></script>
+  </head>
+  <body>
+    <noscript>Bu uygulama için tarayıcıda JavaScript'in açık olması gerekiyor.</noscript>
+    <div id="kok"></div>
+  </body>
+</html>

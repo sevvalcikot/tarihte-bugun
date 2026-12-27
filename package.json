@@ -1,0 +1,18 @@
+{
+  "name": "tarihte-bugun",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "derle": "node derle.mjs",
+    "calistir": "node derle.mjs --calistir",
+    "veri": "node veri/topla.mjs && node veri/hazirla.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
